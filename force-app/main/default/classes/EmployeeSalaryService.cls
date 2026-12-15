@@ -1,6 +1,6 @@
 
 public class EmployeeSalaryService {
-
+// change_1
     // Calculate annual salary
     public static Decimal calculateAnnualSalary(Decimal monthlySalary) {
         if (monthlySalary == null || monthlySalary < 0) {
